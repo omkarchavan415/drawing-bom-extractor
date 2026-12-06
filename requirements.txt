@@ -1,0 +1,6 @@
+PyMuPDF>=1.25,<3
+numpy>=1.26,<3
+opencv-python-headless>=4.9,<6
+Pillow>=10,<13
+pytesseract>=0.3.13,<0.4
+streamlit>=1.45,<2

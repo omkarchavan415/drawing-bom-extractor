@@ -1,0 +1,31 @@
+{
+  "file": "bench-fixture.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "boms": [
+        {
+          "assembly": null,
+          "rows": [
+            {
+              "item": "1",
+              "quantity": 1,
+              "description": "Fixture base",
+              "material": "Steel",
+              "part_number": "BF-001",
+              "extra": {}
+            },
+            {
+              "item": "2",
+              "quantity": 4,
+              "description": "Clamp screw",
+              "material": "Alloy steel",
+              "part_number": "BF-002",
+              "extra": {}
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
